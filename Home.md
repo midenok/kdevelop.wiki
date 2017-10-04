@@ -2,6 +2,8 @@
 
 [KDevelop architecture](http://api.kde.org/extragear-api/kdevelop-apidocs/kdevplatform/html/architecture.html)
 
+[Building KDevelop from Git repository](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository)
+
 ##### Running KDevelop
 ```
 export KDEV_DISABLE_SPLASH=1
