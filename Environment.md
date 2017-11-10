@@ -24,6 +24,9 @@ export KDE_SESSION_VERSION=5
 
 ## Important vars
 ##### QT_PLUGIN_PATH
+```bash
+export QT_PLUGIN_PATH=prefix/lib/x86_64-linux-gnu/plugins/
+```
 
 ## All vars sorted
 ```bash
