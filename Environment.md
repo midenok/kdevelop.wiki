@@ -1,4 +1,10 @@
-### All vars sorted
+## Links
+* [Runtime setup](https://community.kde.org/Guidelines_and_HOWTOs/Build_from_source#Runtime_setup)
+
+## Important vars
+##### QT_PLUGIN_PATH
+
+## All vars sorted
 ```bash
 grep "__GI_getenv" gdb.log | perl -ne 'm/name=.*"(.+)"/; print "$1\n"'|sort -u|uniq
 ```
@@ -222,7 +228,8 @@ XLIBBUFFERSIZE
 XLIB_SKIP_ARGB_VISUALS
 XLOCALEDIR
 ```
-### Vars in run order
+
+## Vars in run order
 ```
 KDEV_DISABLE_JIT
 QT_LOGGING_DEBUG
@@ -2272,7 +2279,8 @@ XDG_DATA_HOME
 HOME
 TZ
 ```
-### Vars' places
+
+## Vars' places
 ```
 Breakpoint 2, __GI_getenv (name=0x416ca1 "KDEV_DISABLE_JIT") at getenv.c:34
 Breakpoint 2, __GI_getenv (name=0x7fffd4c807bb "DISPLAY") at getenv.c:34
