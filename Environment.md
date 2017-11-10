@@ -19,7 +19,7 @@ export QT_PLUGIN_PATH=$KF5/lib/plugins:$KF5/lib64/plugins:$KF5/lib/x86_64-linux-
 export QML2_IMPORT_PATH=$KF5/lib/qml:$KF5/lib64/qml:$KF5/lib/x86_64-linux-gnu/qml:$QTDIR/qml
 # Important  
 export KDE_SESSION_VERSION=5  
-# Use lib64 instead of lib on some systems, like openSUSE
+# Note: use lib64 instead of lib on some systems, like openSUSE
 ```
 
 ## Important vars
