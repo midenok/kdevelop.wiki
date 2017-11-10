@@ -10,3 +10,6 @@ export KDEV_DISABLE_SPLASH=1
 export KDEDIRS=~/src/kde/kdevelop/4.6/opt
 ~/src/kde/kdevelop/4.6/opt/bin/kdevelop
 ```
+
+### Links
+* https://community.kde.org/KDevelop/HowToCompile_v5
