@@ -1,6 +1,7 @@
 ### Good breakpoints
 ```
 b QWidget::setWindowTitle
+b QTextCursor::QTextCursor
 ```
 ### `QTextCursor` ctor on file open
 ```c++
