@@ -1,3 +1,4 @@
+```
 allow_glsl_builtin_variable_redeclaration
 allow_glsl_extension_directive_midshader
 allow_higher_compat_version
@@ -216,7 +217,7 @@ _XKB_OPTIONS_ENABLE
 XLIBBUFFERSIZE
 XLIB_SKIP_ARGB_VISUALS
 XLOCALEDIR
-
+```
 ```
 Breakpoint 2, __GI_getenv (name=0x416ca1 "KDEV_DISABLE_JIT") at getenv.c:34
 Breakpoint 2, __GI_getenv (name=0x7fffd4c807bb "DISPLAY") at getenv.c:34
