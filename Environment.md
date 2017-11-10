@@ -1,5 +1,5 @@
 ### All vars sorted
-```
+```bash
 grep "__GI_getenv" gdb.log | perl -ne 'm/name=.*"(.+)"/; print "$1\n"'|sort -u|uniq
 ```
 ```
