@@ -9,7 +9,7 @@ export QTDIR=/usr
 export CMAKE_PREFIX_PATH=$KF5:$CMAKE_PREFIX_PATH 
 # Very important
 export XDG_DATA_DIRS=$KF5/share:$XDG_DATA_DIRS:/usr/share  
-# Very important
+# Very important, already set
 export XDG_CONFIG_DIRS=$KF5/etc/xdg:$XDG_CONFIG_DIRS:/etc/xdg
 # Important  
 export PATH=$KF5/bin:$QTDIR/bin:$PATH
@@ -17,7 +17,7 @@ export PATH=$KF5/bin:$QTDIR/bin:$PATH
 export QT_PLUGIN_PATH=$KF5/lib/plugins:$KF5/lib64/plugins:$KF5/lib/x86_64-linux-gnu/plugins:$QTDIR/plugins:$QT_PLUGIN_PATH  
 # Important
 export QML2_IMPORT_PATH=$KF5/lib/qml:$KF5/lib64/qml:$KF5/lib/x86_64-linux-gnu/qml:$QTDIR/qml
-# Important  
+# Important, already set  
 export KDE_SESSION_VERSION=5  
 # Note: use lib64 instead of lib on some systems, like openSUSE
 ```
