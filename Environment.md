@@ -27,6 +27,11 @@ export KDE_SESSION_VERSION=5
 ```bash
 export QT_PLUGIN_PATH=prefix/lib/x86_64-linux-gnu/plugins/
 ```
+##### KDE_FULL_SESSION
+```bash
+export KDE_FULL_SESSION=true
+```
+Enables KDE file dialog. This is opened in KDE service process, so will be wrong for chrooted environment.
 
 ## All vars sorted
 ```bash
