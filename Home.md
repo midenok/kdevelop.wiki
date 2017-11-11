@@ -4,6 +4,13 @@
 
 [Building KDevelop from Git repository](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository)
 
+### Running KDevelop 5
+```
+kdevelop -s <session_name>
+```
+
+Without `-s` option it activates existing window and exits.
+
 ### Links
 * https://community.kde.org/KDevelop/HowToCompile_v5
 
