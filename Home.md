@@ -8,7 +8,7 @@ Without `-s` option it activates existing window and exits.
 ### Links
 * [KDE Guidelines and HOWTOs](https://community.kde.org/Guidelines_and_HOWTOs)
 * [Official compile guide](https://community.kde.org/KDevelop/HowToCompile_v5)
-* [KDevelop bugs](https://bugs.kde.org/buglist.cgi?order=Importance&emailreporter1=1&emailtype1=substring&query_format=advanced&bug_status=UNCONFIRMED&bug_status=CONFIRMED&bug_status=ASSIGNED&bug_status=REOPENED&email1=midenok&product=kdevelop)
+* [Bugs reported by me](https://bugs.kde.org/buglist.cgi?order=Importance&emailreporter1=1&emailtype1=substring&query_format=advanced&bug_status=UNCONFIRMED&bug_status=CONFIRMED&bug_status=ASSIGNED&bug_status=REOPENED&email1=midenok&product=kdevelop)
 * [KDevelop architecture](http://api.kde.org/extragear-api/kdevelop-apidocs/kdevplatform/html/architecture.html)
 * [Building KDevelop from Git repository](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository)
 
