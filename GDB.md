@@ -2,3 +2,4 @@
 * [QString printer](http://silmor.de/qtstuff.printqstring.php)
 * [GDB official scripts](https://cgit.kde.org/kde-dev-scripts.git/tree/gdb) (outdated qt5printers)
 * [Qt5 printers](https://github.com/Lekensteyn/qt5printers)
+* [GDB tips by me](https://github.com/midenok/stuff-linux/wiki/GDB-Tips)
