@@ -1,3 +1,6 @@
+### Work in progress
+[Wrong open dialog default directory #4](https://github.com/midenok/kdevelop/issues/4)
+
 ### Running KDevelop 5
 ```
 kdevelop -s <session_name>
