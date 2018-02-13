@@ -1,5 +1,4 @@
-### Work in progress
-[Wrong open dialog default directory #4](https://github.com/midenok/kdevelop/issues/4)
+[Currently in progress](https://github.com/midenok/kdevelop/issues/assigned/midenok)
 
 ### Running KDevelop 5
 ```
